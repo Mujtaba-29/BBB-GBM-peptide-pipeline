@@ -1,0 +1,937 @@
+{
+  "audit_author": [
+    {
+      "name": "Lawrence, C.M.",
+      "pdbx_ordinal": 1
+    },
+    {
+      "name": "Ray, S.",
+      "pdbx_ordinal": 2
+    },
+    {
+      "name": "Babyonyshev, M.",
+      "pdbx_ordinal": 3
+    },
+    {
+      "name": "Galluser, R.",
+      "pdbx_ordinal": 4
+    },
+    {
+      "name": "Borhani, D.",
+      "pdbx_ordinal": 5
+    },
+    {
+      "name": "Harrison, S.C.",
+      "pdbx_ordinal": 6
+    }
+  ],
+  "cell": {
+    "Z_PDB": 32,
+    "angle_alpha": 90.0,
+    "angle_beta": 90.0,
+    "angle_gamma": 90.0,
+    "length_a": 105.4,
+    "length_b": 216.9,
+    "length_c": 361.9
+  },
+  "citation": [
+    {
+      "country": "US",
+      "id": "primary",
+      "journal_abbrev": "Science",
+      "journal_id_ASTM": "SCIEAS",
+      "journal_id_CSD": "0038",
+      "journal_id_ISSN": "0036-8075",
+      "journal_volume": "286",
+      "page_first": "779",
+      "page_last": "782",
+      "pdbx_database_id_DOI": "10.1126/science.286.5440.779",
+      "pdbx_database_id_PubMed": 10531064,
+      "rcsb_authors": [
+        "Lawrence, C.M.",
+        "Ray, S.",
+        "Babyonyshev, M.",
+        "Galluser, R.",
+        "Borhani, D.W.",
+        "Harrison, S.C."
+      ],
+      "rcsb_is_primary": "Y",
+      "rcsb_journal_abbrev": "Science",
+      "title": "Crystal structure of the ectodomain of human transferrin receptor.",
+      "year": 1999
+    }
+  ],
+  "database_2": [
+    {
+      "database_code": "1CX8",
+      "database_id": "PDB",
+      "pdbx_DOI": "10.2210/pdb1cx8/pdb",
+      "pdbx_database_accession": "pdb_00001cx8"
+    },
+    {
+      "database_code": "RCSB009604",
+      "database_id": "RCSB"
+    },
+    {
+      "database_code": "D_1000009604",
+      "database_id": "WWPDB"
+    }
+  ],
+  "diffrn": [
+    {
+      "ambient_temp": 100.0,
+      "crystal_id": "1",
+      "id": "1"
+    }
+  ],
+  "diffrn_detector": [
+    {
+      "detector": "CCD",
+      "diffrn_id": "1",
+      "pdbx_collection_date": "1998-02-09T00:00:00.000+00:00",
+      "type": "ADSC QUANTUM 4"
+    }
+  ],
+  "diffrn_radiation": [
+    {
+      "diffrn_id": "1",
+      "pdbx_diffrn_protocol": "SINGLE WAVELENGTH",
+      "pdbx_monochromatic_or_laue_m_l": "M",
+      "pdbx_scattering_type": "x-ray",
+      "wavelength_id": "1"
+    }
+  ],
+  "diffrn_source": [
+    {
+      "diffrn_id": "1",
+      "pdbx_synchrotron_beamline": "F1",
+      "pdbx_synchrotron_site": "CHESS",
+      "pdbx_wavelength": "0.918",
+      "source": "SYNCHROTRON",
+      "type": "CHESS BEAMLINE F1"
+    }
+  ],
+  "entry": {
+    "id": "1CX8"
+  },
+  "exptl": [
+    {
+      "crystals_number": 1,
+      "method": "X-RAY DIFFRACTION"
+    }
+  ],
+  "exptl_crystal": [
+    {
+      "density_Matthews": 3.61,
+      "density_percent_sol": 65.91,
+      "id": "1"
+    }
+  ],
+  "exptl_crystal_grow": [
+    {
+      "crystal_id": "1",
+      "method": "VAPOR DIFFUSION, HANGING DROP",
+      "pH": 6.7,
+      "pdbx_details": "2.4 M KCl 10 mM KPi 1.5% PEG 20K, pH 6.7, VAPOR DIFFUSION, HANGING DROP, temperature 18K",
+      "temp": 291.0
+    }
+  ],
+  "pdbx_audit_revision_category": [
+    {
+      "category": "exptl_crystal_grow",
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "revision_ordinal": 5
+    },
+    {
+      "category": "chem_comp",
+      "data_content_type": "Structure model",
+      "ordinal": 2,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "entity",
+      "data_content_type": "Structure model",
+      "ordinal": 3,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "pdbx_chem_comp_identifier",
+      "data_content_type": "Structure model",
+      "ordinal": 4,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "pdbx_entity_nonpoly",
+      "data_content_type": "Structure model",
+      "ordinal": 5,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "pdbx_struct_conn_angle",
+      "data_content_type": "Structure model",
+      "ordinal": 6,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "struct_conn",
+      "data_content_type": "Structure model",
+      "ordinal": 7,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "struct_site",
+      "data_content_type": "Structure model",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "struct_site_gen",
+      "data_content_type": "Structure model",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    },
+    {
+      "category": "chem_comp",
+      "data_content_type": "Structure model",
+      "ordinal": 10,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "chem_comp_atom",
+      "data_content_type": "Structure model",
+      "ordinal": 11,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "chem_comp_bond",
+      "data_content_type": "Structure model",
+      "ordinal": 12,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "database_2",
+      "data_content_type": "Structure model",
+      "ordinal": 13,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "pdbx_entry_details",
+      "data_content_type": "Structure model",
+      "ordinal": 14,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "pdbx_modification_feature",
+      "data_content_type": "Structure model",
+      "ordinal": 15,
+      "revision_ordinal": 7
+    },
+    {
+      "category": "struct_sheet",
+      "data_content_type": "Structure model",
+      "ordinal": 16,
+      "revision_ordinal": 7
+    }
+  ],
+  "pdbx_audit_revision_details": [
+    {
+      "data_content_type": "Structure model",
+      "ordinal": 1,
+      "provider": "repository",
+      "revision_ordinal": 1,
+      "type": "Initial release"
+    },
+    {
+      "data_content_type": "Structure model",
+      "description": "Carbohydrate remediation",
+      "ordinal": 2,
+      "provider": "repository",
+      "revision_ordinal": 6,
+      "type": "Remediation"
+    }
+  ],
+  "pdbx_audit_revision_group": [
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 1,
+      "revision_ordinal": 2
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Non-polymer description",
+      "ordinal": 2,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Version format compliance",
+      "ordinal": 3,
+      "revision_ordinal": 3
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 4,
+      "revision_ordinal": 4
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Experimental preparation",
+      "ordinal": 5,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 6,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 7,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Data collection",
+      "ordinal": 9,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Database references",
+      "ordinal": 10,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Derived calculations",
+      "ordinal": 11,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "group": "Structure summary",
+      "ordinal": 12,
+      "revision_ordinal": 7
+    }
+  ],
+  "pdbx_audit_revision_history": [
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 0,
+      "ordinal": 1,
+      "revision_date": "1999-09-09T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 1,
+      "ordinal": 2,
+      "revision_date": "2008-04-27T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 2,
+      "ordinal": 3,
+      "revision_date": "2011-07-13T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 3,
+      "ordinal": 4,
+      "revision_date": "2016-12-14T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 4,
+      "ordinal": 5,
+      "revision_date": "2018-01-31T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 5,
+      "ordinal": 6,
+      "revision_date": "2020-07-29T00:00:00.000+00:00"
+    },
+    {
+      "data_content_type": "Structure model",
+      "major_revision": 1,
+      "minor_revision": 6,
+      "ordinal": 7,
+      "revision_date": "2024-11-06T00:00:00.000+00:00"
+    }
+  ],
+  "pdbx_audit_revision_item": [
+    {
+      "data_content_type": "Structure model",
+      "item": "_exptl_crystal_grow.pdbx_details",
+      "ordinal": 1,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_exptl_crystal_grow.temp",
+      "ordinal": 2,
+      "revision_ordinal": 5
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.name",
+      "ordinal": 3,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.type",
+      "ordinal": 4,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_entity.pdbx_description",
+      "ordinal": 5,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_entity_nonpoly.name",
+      "ordinal": 6,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_auth_asym_id",
+      "ordinal": 7,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_auth_comp_id",
+      "ordinal": 8,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_auth_seq_id",
+      "ordinal": 9,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_label_asym_id",
+      "ordinal": 10,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_label_atom_id",
+      "ordinal": 11,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_label_comp_id",
+      "ordinal": 12,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr1_label_seq_id",
+      "ordinal": 13,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr2_auth_asym_id",
+      "ordinal": 14,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr2_auth_seq_id",
+      "ordinal": 15,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr2_label_asym_id",
+      "ordinal": 16,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_auth_asym_id",
+      "ordinal": 17,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_auth_comp_id",
+      "ordinal": 18,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_auth_seq_id",
+      "ordinal": 19,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_label_asym_id",
+      "ordinal": 20,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_label_atom_id",
+      "ordinal": 21,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_label_comp_id",
+      "ordinal": 22,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.ptnr3_label_seq_id",
+      "ordinal": 23,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_pdbx_struct_conn_angle.value",
+      "ordinal": 24,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_dist_value",
+      "ordinal": 25,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_leaving_atom_flag",
+      "ordinal": 26,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.pdbx_role",
+      "ordinal": 27,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_asym_id",
+      "ordinal": 28,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_comp_id",
+      "ordinal": 29,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_auth_seq_id",
+      "ordinal": 30,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_asym_id",
+      "ordinal": 31,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_atom_id",
+      "ordinal": 32,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_comp_id",
+      "ordinal": 33,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr1_label_seq_id",
+      "ordinal": 34,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_asym_id",
+      "ordinal": 35,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_comp_id",
+      "ordinal": 36,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_auth_seq_id",
+      "ordinal": 37,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_asym_id",
+      "ordinal": 38,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_atom_id",
+      "ordinal": 39,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_comp_id",
+      "ordinal": 40,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_conn.ptnr2_label_seq_id",
+      "ordinal": 41,
+      "revision_ordinal": 6
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_chem_comp.pdbx_synonyms",
+      "ordinal": 42,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_DOI",
+      "ordinal": 43,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_database_2.pdbx_database_accession",
+      "ordinal": 44,
+      "revision_ordinal": 7
+    },
+    {
+      "data_content_type": "Structure model",
+      "item": "_struct_sheet.number_strands",
+      "ordinal": 45,
+      "revision_ordinal": 7
+    }
+  ],
+  "pdbx_database_status": {
+    "deposit_site": "RCSB",
+    "pdb_format_compatible": "Y",
+    "process_site": "RCSB",
+    "recvd_initial_deposition_date": "1999-08-28T00:00:00.000+00:00",
+    "status_code": "REL",
+    "status_code_sf": "REL"
+  },
+  "pdbx_vrpt_summary": {
+    "attempted_validation_steps": "molprobity,validation-pack,xtriage,eds,mogul,validation_schema,percentiles,writexml,writecif,writepdf",
+    "ligands_for_buster_report": "N",
+    "report_creation_date": "2026-03-18T01:29:00.000+00:00"
+  },
+  "pdbx_vrpt_summary_diffraction": [
+    {
+      "B_factor_type": "FULL",
+      "CCP4_version": "9.0.010 (Gargrove)",
+      "DCC_R": 0.2675,
+      "EDS_R": 0.2744,
+      "EDS_res_high": 3.2,
+      "EDS_res_low": 8.0,
+      "Fo_Fc_correlation": 0.86,
+      "I_over_sigma": "2.83(3.19A)",
+      "Padilla_Yeates_L2_mean": 0.317,
+      "Padilla_Yeates_L_mean": 0.488,
+      "Wilson_B_aniso": "[100.097,95.865,86.045,0.000,0.000,0.000]",
+      "Wilson_B_estimate": 91.558,
+      "acentric_outliers": 8,
+      "bulk_solvent_b": 65.277,
+      "bulk_solvent_k": 0.268,
+      "centric_outliers": 0,
+      "data_anisotropy": 0.149,
+      "data_completeness": 73.7,
+      "density_fitness_version": "1.0.12",
+      "exp_method": "x-ray",
+      "num_miller_indices": 110471,
+      "number_reflns_R_free": 0,
+      "percent_RSRZ_outliers": 4.13,
+      "percent_free_reflections": 0.0,
+      "trans_NCS_details": "The largest off-origin peak in the Patterson function is 3.34% of the height of the origin peak. No significant pseudotranslation is detected."
+    }
+  ],
+  "pdbx_vrpt_summary_geometry": [
+    {
+      "angles_RMSZ": 0.98,
+      "bonds_RMSZ": 0.46,
+      "clashscore": 51.42,
+      "num_H_reduce": 40135,
+      "num_angles_RMSZ": 56168,
+      "num_bonds_RMSZ": 41416,
+      "percent_ramachandran_outliers": 5.69,
+      "percent_rotamer_outliers": 8.51
+    }
+  ],
+  "rcsb_accession_info": {
+    "deposit_date": "1999-08-28T00:00:00.000+00:00",
+    "has_released_experimental_data": "Y",
+    "initial_release_date": "1999-09-09T00:00:00.000+00:00",
+    "major_revision": 1,
+    "minor_revision": 6,
+    "revision_date": "2024-11-06T00:00:00.000+00:00",
+    "status_code": "REL"
+  },
+  "rcsb_entry_container_identifiers": {
+    "assembly_ids": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "entity_ids": [
+      "1",
+      "2",
+      "3"
+    ],
+    "entry_id": "1CX8",
+    "model_ids": [
+      1
+    ],
+    "non_polymer_entity_ids": [
+      "2",
+      "3"
+    ],
+    "polymer_entity_ids": [
+      "1"
+    ],
+    "pubmed_id": 10531064,
+    "rcsb_id": "1CX8"
+  },
+  "rcsb_entry_info": {
+    "assembly_count": 4,
+    "branched_entity_count": 0,
+    "cis_peptide_count": 0,
+    "deposited_atom_count": 40808,
+    "deposited_branched_entity_instance_count": 0,
+    "deposited_deuterated_water_count": 0,
+    "deposited_hydrogen_atom_count": 0,
+    "deposited_model_count": 1,
+    "deposited_modeled_polymer_monomer_count": 5112,
+    "deposited_nonpolymer_entity_instance_count": 48,
+    "deposited_polymer_entity_instance_count": 8,
+    "deposited_polymer_monomer_count": 5112,
+    "deposited_solvent_atom_count": 0,
+    "deposited_unmodeled_polymer_monomer_count": 0,
+    "diffrn_radiation_wavelength_maximum": 0.918,
+    "diffrn_radiation_wavelength_minimum": 0.918,
+    "disulfide_bond_count": 16,
+    "entity_count": 3,
+    "experimental_method": "X-ray",
+    "experimental_method_count": 1,
+    "inter_mol_covalent_bond_count": 24,
+    "inter_mol_metalic_bond_count": 125,
+    "molecular_weight": 581.9,
+    "na_polymer_entity_types": "Other",
+    "nonpolymer_bound_components": [
+      "NAG",
+      "SM"
+    ],
+    "nonpolymer_entity_count": 2,
+    "nonpolymer_molecular_weight_maximum": 0.22,
+    "nonpolymer_molecular_weight_minimum": 0.15,
+    "polymer_composition": "homomeric protein",
+    "polymer_entity_count": 1,
+    "polymer_entity_count_DNA": 0,
+    "polymer_entity_count_RNA": 0,
+    "polymer_entity_count_nucleic_acid": 0,
+    "polymer_entity_count_nucleic_acid_hybrid": 0,
+    "polymer_entity_count_protein": 1,
+    "polymer_entity_taxonomy_count": 1,
+    "polymer_molecular_weight_maximum": 71.62,
+    "polymer_molecular_weight_minimum": 71.62,
+    "polymer_monomer_count_maximum": 639,
+    "polymer_monomer_count_minimum": 639,
+    "resolution_combined": [
+      3.2
+    ],
+    "selected_polymer_entity_types": "Protein (only)",
+    "software_programs_combined": [
+      "CNS",
+      "DENZO",
+      "DM",
+      "SCALEPACK"
+    ],
+    "solvent_entity_count": 0,
+    "structure_determination_methodology": "experimental",
+    "structure_determination_methodology_priority": 10,
+    "diffrn_resolution_high": {
+      "provenance_source": "Depositor assigned",
+      "value": 3.2
+    }
+  },
+  "rcsb_primary_citation": {
+    "country": "US",
+    "id": "primary",
+    "journal_abbrev": "Science",
+    "journal_id_ASTM": "SCIEAS",
+    "journal_id_CSD": "0038",
+    "journal_id_ISSN": "0036-8075",
+    "journal_volume": "286",
+    "page_first": "779",
+    "page_last": "782",
+    "pdbx_database_id_DOI": "10.1126/science.286.5440.779",
+    "pdbx_database_id_PubMed": 10531064,
+    "rcsb_ORCID_identifiers": [
+      "?",
+      "?",
+      "?",
+      "?",
+      "?",
+      "?"
+    ],
+    "rcsb_authors": [
+      "Lawrence, C.M.",
+      "Ray, S.",
+      "Babyonyshev, M.",
+      "Galluser, R.",
+      "Borhani, D.W.",
+      "Harrison, S.C."
+    ],
+    "rcsb_journal_abbrev": "Science",
+    "title": "Crystal structure of the ectodomain of human transferrin receptor.",
+    "year": 1999
+  },
+  "refine": [
+    {
+      "ls_R_factor_R_free": 0.2836,
+      "ls_R_factor_R_work": 0.2434,
+      "ls_d_res_high": 3.2,
+      "ls_d_res_low": 8.0,
+      "ls_number_reflns_R_free": 5494,
+      "ls_number_reflns_all": 108836,
+      "ls_number_reflns_obs": 108836,
+      "ls_percent_reflns_obs": 79.2,
+      "pdbx_R_Free_selection_details": "RANDOM",
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ls_sigma_F": 0.0,
+      "pdbx_refine_id": "X-RAY DIFFRACTION",
+      "pdbx_stereochemistry_target_values": "Engh & Huber"
+    }
+  ],
+  "refine_hist": [
+    {
+      "cycle_id": "LAST",
+      "d_res_high": 3.2,
+      "d_res_low": 8.0,
+      "number_atoms_solvent": 0,
+      "number_atoms_total": 40808,
+      "pdbx_number_atoms_ligand": 360,
+      "pdbx_number_atoms_nucleic_acid": 0,
+      "pdbx_number_atoms_protein": 40448,
+      "pdbx_refine_id": "X-RAY DIFFRACTION"
+    }
+  ],
+  "reflns": [
+    {
+      "B_iso_Wilson_estimate": 40.0,
+      "d_resolution_high": 3.2,
+      "d_resolution_low": 15.0,
+      "number_all": 110528,
+      "number_obs": 110528,
+      "observed_criterion_sigma_I": -3.0,
+      "pdbx_Rmerge_I_obs": 0.099,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_netI_over_sigmaI": 10.6,
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 4.0,
+      "percent_possible_obs": 82.0
+    }
+  ],
+  "reflns_shell": [
+    {
+      "Rmerge_I_obs": 0.337,
+      "d_res_high": 3.2,
+      "d_res_low": 3.25,
+      "number_unique_all": 2143,
+      "pdbx_diffrn_id": [
+        "1"
+      ],
+      "pdbx_ordinal": 1,
+      "pdbx_redundancy": 2.0,
+      "percent_possible_all": 32.0
+    }
+  ],
+  "software": [
+    {
+      "classification": "data reduction",
+      "name": "DENZO",
+      "pdbx_ordinal": 1
+    },
+    {
+      "classification": "data scaling",
+      "name": "SCALEPACK",
+      "pdbx_ordinal": 2
+    },
+    {
+      "classification": "model building",
+      "name": "DM",
+      "pdbx_ordinal": 3
+    },
+    {
+      "classification": "refinement",
+      "name": "CNS",
+      "pdbx_ordinal": 4
+    },
+    {
+      "classification": "phasing",
+      "name": "DM",
+      "pdbx_ordinal": 5
+    }
+  ],
+  "struct": {
+    "title": "CRYSTAL STRUCTURE OF THE ECTODOMAIN OF HUMAN TRANSFERRIN RECEPTOR"
+  },
+  "struct_keywords": {
+    "pdbx_keywords": "METAL TRANSPORT",
+    "text": "HUMAN TRANSFERRIN RECEPTOR, METAL TRANSPORT"
+  },
+  "symmetry": {
+    "Int_Tables_number": 19,
+    "space_group_name_H_M": "P 21 21 21"
+  },
+  "rcsb_id": "1CX8"
+}

@@ -1,0 +1,1773 @@
+{
+  "source": "DBAASP",
+  "fetched_at_utc": "2026-12-22T11:54:11.018028+00:00",
+  "record_count": 50,
+  "records": [
+    {
+      "dbaasp_id": "DBAASPR_54",
+      "numeric_id": 54,
+      "name": "Halocidin subunit B",
+      "sequence": "ALLHHGLNCAKGVLA",
+      "length": 15,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "-",
+          "lysis_group": null,
+          "concentration": "NA",
+          "activity_numeric": 1111111.0,
+          "unit": null,
+          "note": "Not active up to 100 micro g/ ml"
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_79",
+      "numeric_id": 79,
+      "name": "Dermaseptin S4 (1-15)AMD[M4K]",
+      "sequence": "ALWKTLLKKVLKAAA",
+      "length": 15,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "20±1",
+          "activity_numeric": 33.1434,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_108",
+      "numeric_id": 108,
+      "name": "Dermaseptin S4 (1-13)AMD[M4K]",
+      "sequence": "ALWKTLLKKVLKA",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "57±3",
+          "activity_numeric": 86.35557,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "21.2±0.6",
+          "activity_numeric": 32.118214,
+          "unit": "µM",
+          "note": "Infected erythrocytes"
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_144",
+      "numeric_id": 144,
+      "name": "LL-37 (17-29)",
+      "sequence": "FKRIVQRIKDFLR",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "CEM-SS cells",
+          "activity_measure": "50% cell death",
+          "lysis_group": "50% Cell death",
+          "concentration": "10.4",
+          "activity_numeric": 17.899857,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human corneal epithelial cells HCE-2",
+          "activity_measure": "EC50",
+          "lysis_group": "EC50",
+          "concentration": ">200",
+          "activity_numeric": 200.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "10% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "160",
+          "activity_numeric": 275.3824,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_145",
+      "numeric_id": 145,
+      "name": "",
+      "sequence": "RLFDKIRQVIRKF",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "CEM-SS cells",
+          "activity_measure": "50% cell death",
+          "lysis_group": "50% Cell death",
+          "concentration": "33.7",
+          "activity_numeric": 58.00242,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_146",
+      "numeric_id": 146,
+      "name": "LL-37 fragment KR-12",
+      "sequence": "KRIVQRIKDFLR",
+      "length": 12,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "CEM-SS cells",
+          "activity_measure": "50% cell death",
+          "lysis_group": "50% Cell death",
+          "concentration": ">63.5",
+          "activity_numeric": 99.94646,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "0.45±0.10",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "175",
+          "activity_numeric": 175.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": ">80",
+          "activity_numeric": 125.9168,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Mouse osteoblastic cells MC3T3-E1",
+          "activity_measure": "",
+          "lysis_group": null,
+          "concentration": "NA",
+          "activity_numeric": 1111111.0,
+          "unit": null,
+          "note": "Not active up to 312.5  µg/ml"
+        },
+        {
+          "target_cell": "Human umbilical vein endothelial cells HUVEC",
+          "activity_measure": "0% Cytotoxicity",
+          "lysis_group": "0-10% Cytotoxicity",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human keratinocytes HaCat",
+          "activity_measure": "0% Cytotoxicity",
+          "lysis_group": "0-10% Cytotoxicity",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Mouse erythrocytes",
+          "activity_measure": "<1% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_159",
+      "numeric_id": 159,
+      "name": "Cathelicidin-6 (1-15)",
+      "sequence": "GRFKRFRKKFKKLFK",
+      "length": 15,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "CEM-SS cells",
+          "activity_measure": "50% cell death",
+          "lysis_group": "50% Cell death",
+          "concentration": ">49.6",
+          "activity_numeric": 100.221756,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPR_160",
+      "numeric_id": 160,
+      "name": "Tritrpticin",
+      "sequence": "VRRFPWWWPFLRR",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "37% Hemolysis",
+          "lysis_group": "30-40% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "380",
+          "activity_numeric": 380.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Mouse fibroblasts NIH 3T3",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "145",
+          "activity_numeric": 145.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "40% Hemolysis",
+          "lysis_group": "40-50% Hemolysis",
+          "concentration": "190",
+          "activity_numeric": 361.4427,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human PBMC",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "40.6",
+          "activity_numeric": 77.2346,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_197",
+      "numeric_id": 197,
+      "name": "BP100",
+      "sequence": "KKLFKKILKYL",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "54% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "250",
+          "activity_numeric": 356.48248,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": ">100",
+          "activity_numeric": 142.593,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human gastric epithelial cells GES-1",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "57.9±5.2",
+          "activity_numeric": 82.56135,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "(22±2.8)% Hemolysis",
+          "lysis_group": "20-30% Hemolysis",
+          "concentration": "150",
+          "activity_numeric": 213.8895,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Mouse fibroblasts NIH 3T3",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "62.5±6.4",
+          "activity_numeric": 89.12062,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Horse erythrocytes",
+          "activity_measure": "43±1.4% Hemolysis",
+          "lysis_group": "40-50% Hemolysis",
+          "concentration": "250",
+          "activity_numeric": 356.48248,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Horse erythrocytes",
+          "activity_measure": "57±4.6% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "375",
+          "activity_numeric": 534.72375,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human umbilical vein endothelial cells HUVEC",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "66.8±5.1",
+          "activity_numeric": 95.25213,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "7% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "1.25",
+          "activity_numeric": 1.7824124,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "9% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "2.5",
+          "activity_numeric": 3.5648248,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "13% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "5",
+          "activity_numeric": 7.1296496,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "18% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "10",
+          "activity_numeric": 14.259299,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "36% Hemolysis",
+          "lysis_group": "30-40% Hemolysis",
+          "concentration": "20",
+          "activity_numeric": 28.518599,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "59% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "40",
+          "activity_numeric": 57.037197,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "80% Hemolysis",
+          "lysis_group": "80-90% Hemolysis",
+          "concentration": "80",
+          "activity_numeric": 114.074394,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "92% Hemolysis",
+          "lysis_group": "90-100% Hemolysis",
+          "concentration": "160",
+          "activity_numeric": 228.14879,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_256",
+      "numeric_id": 256,
+      "name": "Amphipathic-1l, K6L9",
+      "sequence": "LKLLKKLLKKLLKLL",
+      "length": 15,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "100% Hemolysis",
+          "lysis_group": "90-100% Hemolysis",
+          "concentration": "180",
+          "activity_numeric": 180.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "100% Hemolysis",
+          "lysis_group": "90-100% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 181.055,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_261",
+      "numeric_id": 261,
+      "name": "RW4",
+      "sequence": "RWRWRWRW",
+      "length": 8,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Sheep erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 138.667,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human embryonic kidney HEK293 cells",
+          "activity_measure": "",
+          "lysis_group": null,
+          "concentration": "NA",
+          "activity_numeric": 1111111.0,
+          "unit": null,
+          "note": "Not active up to 32 µg/mL"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "",
+          "lysis_group": null,
+          "concentration": "NA",
+          "activity_numeric": 1111111.0,
+          "unit": null,
+          "note": "Not active up to 32 µg/mL"
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_262",
+      "numeric_id": 262,
+      "name": "[RW]5",
+      "sequence": "RWRWRWRWRW",
+      "length": 10,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Sheep erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "76",
+          "activity_numeric": 131.41008,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_273",
+      "numeric_id": 273,
+      "name": "Lactoferricin (21-31)",
+      "sequence": "FQWQRNMRKVR",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "3% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": ">=16",
+          "activity_numeric": 24.79792,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_447",
+      "numeric_id": 447,
+      "name": "Cecropin (1-7)+Melittin (2-9), CAMEL",
+      "sequence": "KWKLFKKIGAVLKVL",
+      "length": 15,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Sheep erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "40.2±2.2",
+          "activity_numeric": 71.36947,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "18.9±1.71",
+          "activity_numeric": 33.554302,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human PBMC",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "12.9±2.51",
+          "activity_numeric": 22.902143,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human keratinocytes HaCat",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "3.32",
+          "activity_numeric": 3.32,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Mouse erythrocytes",
+          "activity_measure": "40±5% Hemolysis",
+          "lysis_group": "40-50% Hemolysis",
+          "concentration": "34",
+          "activity_numeric": 60.36224,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human fibroblasts WI-38",
+          "activity_measure": "LD50",
+          "lysis_group": "LD50",
+          "concentration": "32",
+          "activity_numeric": 32.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_488",
+      "numeric_id": 488,
+      "name": "dhvar4",
+      "sequence": "KRLFKKLLFSLRKY",
+      "length": 14,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "42±12",
+          "activity_numeric": 77.46396,
+          "unit": "µM",
+          "note": " Individual 1"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "58±2.0",
+          "activity_numeric": 106.97404,
+          "unit": "µM",
+          "note": " Individual 2"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "35±3.0",
+          "activity_numeric": 64.5533,
+          "unit": "µM",
+          "note": " Individual 3"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "23±2.0",
+          "activity_numeric": 42.42074,
+          "unit": "µM",
+          "note": " Individual 4"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": ">109",
+          "activity_numeric": 201.03741,
+          "unit": "µM",
+          "note": "With 150 mM NaCl"
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPR_491",
+      "numeric_id": 491,
+      "name": "Cathelicidin-4, Indolicidin",
+      "sequence": "ILPWKWPWWPWRR",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "5% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "50",
+          "activity_numeric": 50.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "254",
+          "activity_numeric": 254.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "35% Hemolysis",
+          "lysis_group": "30-40% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Rat erythrocytes",
+          "activity_measure": "100% Hemolysis",
+          "lysis_group": "90-100% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": "100% hemolytic activity is observed beyond 70 micro g/ml"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "23% Hemolysis",
+          "lysis_group": "20-30% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 28.61055,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Sheep erythrocytes",
+          "activity_measure": "4% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 28.61055,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "56.98% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "250",
+          "activity_numeric": 250.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human lung normal epithelial cells NL20",
+          "activity_measure": "",
+          "lysis_group": null,
+          "concentration": "NA",
+          "activity_numeric": 1111111.0,
+          "unit": null,
+          "note": "Not active up to 62.5 µg/ml"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "10% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "64",
+          "activity_numeric": 64.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Rat erythrocytes",
+          "activity_measure": "5% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "25",
+          "activity_numeric": 47.68425,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Murine macrophage cells J774A.1",
+          "activity_measure": "LD50",
+          "lysis_group": "LD50",
+          "concentration": "11",
+          "activity_numeric": 20.98107,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Swine testis cells ST",
+          "activity_measure": "50% Cytotoxicity",
+          "lysis_group": "50-60% Cytotoxicity",
+          "concentration": "603",
+          "activity_numeric": 603.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_492",
+      "numeric_id": 492,
+      "name": "CP11CN",
+      "sequence": "ILKKWPWWPWRRK",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "<5% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "256",
+          "activity_numeric": 256.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_493",
+      "numeric_id": 493,
+      "name": "Cathelicidin-4/Indolicidin [P3A][P7A][P10A], CP10A",
+      "sequence": "ILAWKWAWWAWRR",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human dermal fibroblasts",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "77.8±12.9",
+          "activity_numeric": 142.31566,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_494",
+      "numeric_id": 494,
+      "name": "Bac2A-NH2, Cathelicidin-1 [C3,11A]-NH2",
+      "sequence": "RLARIVVIRVAR",
+      "length": 12,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "0% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "188",
+          "activity_numeric": 188.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_496",
+      "numeric_id": 496,
+      "name": "Dhvar2",
+      "sequence": "KRLFKELLFSLRKY",
+      "length": 14,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "89±12",
+          "activity_numeric": 164.14449,
+          "unit": "µM",
+          "note": "Individual 1"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": ">108",
+          "activity_numeric": 199.18655,
+          "unit": "µM",
+          "note": "Individual 2"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "73±2.0",
+          "activity_numeric": 134.63536,
+          "unit": "µM",
+          "note": "Individual 3"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "59±0.1",
+          "activity_numeric": 108.81488,
+          "unit": "µM",
+          "note": "Individual 4"
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_497",
+      "numeric_id": 497,
+      "name": "Dhvar3",
+      "sequence": "KRLFKKLKFSLRKY",
+      "length": 14,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "51±21",
+          "activity_numeric": 94.8804,
+          "unit": "µM",
+          "note": "Individual 1"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "83±13",
+          "activity_numeric": 154.4132,
+          "unit": "µM",
+          "note": "Individual 2"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "35±3.0",
+          "activity_numeric": 65.114,
+          "unit": "µM",
+          "note": "Individual 3"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "20±2.5",
+          "activity_numeric": 37.208,
+          "unit": "µM",
+          "note": "Individual 4"
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_498",
+      "numeric_id": 498,
+      "name": "dhvar5",
+      "sequence": "LLLFLLKKRKKRKY",
+      "length": 14,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "58±23",
+          "activity_numeric": 107.44268,
+          "unit": "µM",
+          "note": "Individual 1"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "99±10",
+          "activity_numeric": 183.39354,
+          "unit": "µM",
+          "note": "Individual 2"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "65±15",
+          "activity_numeric": 120.4099,
+          "unit": "µM",
+          "note": "Individual 3"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "29±2.5",
+          "activity_numeric": 53.72134,
+          "unit": "µM",
+          "note": "Individual 4"
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPR_506",
+      "numeric_id": 506,
+      "name": "Temporin-A",
+      "sequence": "FLPLIGRVLSGIL",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "28% Hemolysis",
+          "lysis_group": "20-30% Hemolysis",
+          "concentration": "40",
+          "activity_numeric": 55.8716,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "13% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "20",
+          "activity_numeric": 27.9358,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "10% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "10",
+          "activity_numeric": 13.9679,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "4% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "5",
+          "activity_numeric": 6.98395,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "1% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "2.5",
+          "activity_numeric": 3.491975,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human keratinocytes HaCat",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "7.91",
+          "activity_numeric": 7.91,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_520",
+      "numeric_id": 520,
+      "name": "",
+      "sequence": "RRGWVLALVLRYGRR",
+      "length": 15,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "24% Hemolysis",
+          "lysis_group": "20-30% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 28.06935,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Sheep erythrocytes",
+          "activity_measure": "15% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 28.06935,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_522",
+      "numeric_id": 522,
+      "name": "*VAYR*",
+      "sequence": "RRGWVLALYLRYGRR",
+      "length": 15,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "23% Hemolysis",
+          "lysis_group": "20-30% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 29.0301,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Sheep erythrocytes",
+          "activity_measure": "0% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 29.0301,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_524",
+      "numeric_id": 524,
+      "name": "",
+      "sequence": "RRGWALRLVLAY",
+      "length": 12,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "20% Hemolysis",
+          "lysis_group": "20-30% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 22.10715,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Sheep erythrocytes",
+          "activity_measure": "3% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 22.10715,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_526",
+      "numeric_id": 526,
+      "name": "*VVRG*",
+      "sequence": "WVLVLRLGY",
+      "length": 9,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "21% Hemolysis",
+          "lysis_group": "20-30% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 16.776,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Sheep erythrocytes",
+          "activity_measure": "16% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "15",
+          "activity_numeric": 16.776,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_558",
+      "numeric_id": 558,
+      "name": "Histatin 5 (4-15), P-113",
+      "sequence": "AKRHHGYKRKFH",
+      "length": 12,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "1% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 156.785,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_563",
+      "numeric_id": 563,
+      "name": "LFcin 17-30",
+      "sequence": "FKCRRWQWRMKKLG",
+      "length": 14,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "-",
+          "lysis_group": null,
+          "concentration": "NA",
+          "activity_numeric": 1111111.0,
+          "unit": null,
+          "note": "Not active upto 100 micro M"
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "<15% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "<50",
+          "activity_numeric": 96.322,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_614",
+      "numeric_id": 614,
+      "name": "Dermaseptin S4 (1-12)",
+      "sequence": "ALWMTLLKKVLK",
+      "length": 12,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 144.694,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_615",
+      "numeric_id": 615,
+      "name": "Dermaseptin S4 (5-16)",
+      "sequence": "TLLKKVLKAAAK",
+      "length": 12,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": ">80",
+          "activity_numeric": 103.016,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": ">50",
+          "activity_numeric": 64.385,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_620",
+      "numeric_id": 620,
+      "name": "Dermaseptin S4 (1-10)AMD[M4K]",
+      "sequence": "ALWKTLLKKV",
+      "length": 10,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": ">100",
+          "activity_numeric": 120.159,
+          "unit": "µM",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": ">50",
+          "activity_numeric": 60.0795,
+          "unit": "µM",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_621",
+      "numeric_id": 621,
+      "name": "Indolicidin/Cathelicidin-4 [W8K]",
+      "sequence": "ILPWKWPKWPWRR",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "5% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": ">200",
+          "activity_numeric": 200.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_622",
+      "numeric_id": 622,
+      "name": "Indolicidin/Cathelicidin-4 [W8K][W9K]",
+      "sequence": "ILPWKWPKKPWRR",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "5% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": ">200",
+          "activity_numeric": 200.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_623",
+      "numeric_id": 623,
+      "name": "Indolicidin/Cathelicidin-4 [W6K][W8K][W9K]",
+      "sequence": "ILPWKKPKKPWRR",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "5% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": ">200",
+          "activity_numeric": 200.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_624",
+      "numeric_id": 624,
+      "name": "Indolicidin/Cathelicidin-4 [W6K][W8K][W9K][W11K]",
+      "sequence": "ILPWKKPKKPKRR",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": "AMD",
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "5% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": ">200",
+          "activity_numeric": 200.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_634",
+      "numeric_id": 634,
+      "name": "Gaegurin 5 (1-13)",
+      "sequence": "FLGALFKVASKVL",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "26% Hemolysis",
+          "lysis_group": "20-30% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "1% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_635",
+      "numeric_id": 635,
+      "name": "Gaegurin 5 (3-13)",
+      "sequence": "GALFKVASKVL",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "4% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_640",
+      "numeric_id": 640,
+      "name": "Gaegurin 5 (1-13)[G3K]",
+      "sequence": "FLKALFKVASKVL",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "43% Hemolysis",
+          "lysis_group": "40-50% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_641",
+      "numeric_id": 641,
+      "name": "Gaegurin 5 (1-13)[G3K][S10L]",
+      "sequence": "FLKALFKVALKVL",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "100% Hemolysis",
+          "lysis_group": "90-100% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_642",
+      "numeric_id": 642,
+      "name": "Gaegurin 5 (1-13)[F1A]",
+      "sequence": "ALGALFKVASKVL",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "11% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_643",
+      "numeric_id": 643,
+      "name": "Gaegurin 5 (1-13)[F1W]",
+      "sequence": "WLGALFKVASKVL",
+      "length": 13,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "100% Hemolysis",
+          "lysis_group": "90-100% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_644",
+      "numeric_id": 644,
+      "name": "Gaegurin 5 (1-11)[F1W]",
+      "sequence": "WLGALFKVASK",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "5% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_645",
+      "numeric_id": 645,
+      "name": "Gaegurin 5 (1-11)[L2W]",
+      "sequence": "FWGALFKVASK",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "12% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_646",
+      "numeric_id": 646,
+      "name": "Gaegurin 5 (1-11)[G3W]",
+      "sequence": "FLWALFKVASK",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "50% Hemolysis",
+          "lysis_group": "50-60% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_653",
+      "numeric_id": 653,
+      "name": "Gaegurin 5 (1-11)[F6W]",
+      "sequence": "FLGALWKVASK",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "2% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_655",
+      "numeric_id": 655,
+      "name": "Gaegurin 5 (1-11)[V8W]",
+      "sequence": "FLGALFKWASK",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "7% Hemolysis",
+          "lysis_group": "0-10% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        },
+        {
+          "target_cell": "Normal breast cells MCF-10a",
+          "activity_measure": "IC50",
+          "lysis_group": "IC50",
+          "concentration": "434.79",
+          "activity_numeric": 434.79,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_663",
+      "numeric_id": 663,
+      "name": "Gaegurin 5 (1-11)[S10W]",
+      "sequence": "FLGALFKVAWK",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "24% Hemolysis",
+          "lysis_group": "20-30% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_665",
+      "numeric_id": 665,
+      "name": "Gaegurin 5 (1-11)[A4L]",
+      "sequence": "FLGLLFKVASK",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "14% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    },
+    {
+      "dbaasp_id": "DBAASPS_666",
+      "numeric_id": 666,
+      "name": "Gaegurin 5 (1-11)[A4K]\t",
+      "sequence": "FLGKLFKVASK",
+      "length": 11,
+      "n_term_mod": null,
+      "c_term_mod": null,
+      "is_positive_bbb": false,
+      "control_role": "negative_toxicity_control",
+      "hemolytic_cytotoxic_activities": [
+        {
+          "target_cell": "Human erythrocytes",
+          "activity_measure": "14% Hemolysis",
+          "lysis_group": "10-20% Hemolysis",
+          "concentration": "100",
+          "activity_numeric": 100.0,
+          "unit": "µg/ml",
+          "note": null
+        }
+      ]
+    }
+  ]
+}

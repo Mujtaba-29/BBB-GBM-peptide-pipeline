@@ -1,0 +1,37 @@
+{
+  "source": "RCSB PDB",
+  "fetched_at_utc": "2026-12-22T11:53:48.290549+00:00",
+  "receptor_count": 2,
+  "receptors": [
+    {
+      "pdb_id": "1CX8",
+      "receptor": "TfR1",
+      "description": "Human transferrin receptor 1 ectodomain",
+      "title": "CRYSTAL STRUCTURE OF THE ECTODOMAIN OF HUMAN TRANSFERRIN RECEPTOR",
+      "experimental_method": "X-RAY DIFFRACTION",
+      "resolution_angstrom": 3.2,
+      "polymer_entity_count": 1,
+      "deposited_atom_count": 40808,
+      "deposit_date": "1999-08-28T00:00:00.000+00:00",
+      "release_date": "1999-09-09T00:00:00.000+00:00",
+      "pdb_file": "data/processed/receptors/1CX8.pdb",
+      "metadata_file": "data/processed/receptors/1CX8_metadata.json",
+      "pdb_size_bytes": 3486645
+    },
+    {
+      "pdb_id": "1L5G",
+      "receptor": "avb3",
+      "description": "Human integrin alpha-V beta-3 extracellular segment with RGD ligand",
+      "title": "CRYSTAL STRUCTURE OF THE EXTRACELLULAR SEGMENT OF INTEGRIN AVB3 IN COMPLEX WITH AN ARG-GLY-ASP LIGAND",
+      "experimental_method": "X-RAY DIFFRACTION",
+      "resolution_angstrom": 3.2,
+      "polymer_entity_count": 3,
+      "deposited_atom_count": 11700,
+      "deposit_date": "2002-03-06T00:00:00.000+00:00",
+      "release_date": "2002-04-17T00:00:00.000+00:00",
+      "pdb_file": "data/processed/receptors/1L5G.pdb",
+      "metadata_file": "data/processed/receptors/1L5G_metadata.json",
+      "pdb_size_bytes": 1062882
+    }
+  ]
+}

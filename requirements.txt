@@ -1,0 +1,11 @@
+requests
+lxml
+pandas
+pydantic>=2
+biopython
+peptides
+scikit-learn
+lightgbm
+xgboost
+shap
+pytest

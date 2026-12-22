@@ -1,0 +1,3 @@
+name,sequence,length,target_receptor,topology,is_positive_bbb,role,molecular_weight,net_charge_ph74,hydrophobicity_kd
+Angiopep-2,TFFYGGSRGKRNNFKTEEY,19,LRP1,linear,True,benchmark,2301.503,1.991,-1.495
+iRGD,CRGDKGPDC,9,avb3,cyclic_disulfide,True,benchmark,950.052,-0.29,-1.422
